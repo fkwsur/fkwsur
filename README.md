@@ -1,4 +1,4 @@
-<h3><img src="https://blog.kakaocdn.net/dn/bdnCYc/btsCSzYmFy8/YKiKfLb2Lw9fIS9gQV2qyk/img.gif" alt="digimon" width="130" />SKILLS<img src="https://blog.kakaocdn.net/dn/vVZRJ/btsCMqaEGuh/vPkdzEgwygx93uXOOWp7u1/img.gif" alt="digimon" width="130" /></h3>
+<h3 align="center"><img src="https://blog.kakaocdn.net/dn/bdnCYc/btsCSzYmFy8/YKiKfLb2Lw9fIS9gQV2qyk/img.gif" alt="digimon" width="130" />SKILLS<img src="https://blog.kakaocdn.net/dn/vVZRJ/btsCMqaEGuh/vPkdzEgwygx93uXOOWp7u1/img.gif" alt="digimon" width="130" /></h3>
 
 ```json
 {
@@ -12,6 +12,6 @@
 }
 ```
 
-<h3><img src="https://blog.kakaocdn.net/dn/cDbC0Z/btsCP4SegE5/P0ibtdUQzKI0jIJZKMB3n0/img.gif" alt="digimon" width="50" />CONTRIBUTIONS<img src="https://blog.kakaocdn.net/dn/lpgjy/btsCUB2stO9/xEaXiD3owP5Z0pPZRm5vLk/img.gif" alt="digimon" width="50" /></h3>
+<h3 align="center"><img src="https://blog.kakaocdn.net/dn/cDbC0Z/btsCP4SegE5/P0ibtdUQzKI0jIJZKMB3n0/img.gif" alt="digimon" width="50" />CONTRIBUTIONS<img src="https://blog.kakaocdn.net/dn/lpgjy/btsCUB2stO9/xEaXiD3owP5Z0pPZRm5vLk/img.gif" alt="digimon" width="50" /></h3>
 
-![](./profile-3d-contrib/profile-gitblock.svg)
+<p align="center"><img src="./profile-3d-contrib/profile-gitblock.svg" /></p>
